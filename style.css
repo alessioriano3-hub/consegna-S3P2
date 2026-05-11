@@ -1,0 +1,14 @@
+/* Classe per nascondere le immagini */
+
+.hidden {
+    display: none;
+}
+
+/* Esempio di stile per la classe aggiunta ai link */
+
+.amazon-link {
+    color: orange;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 1px solid orange;
+}
